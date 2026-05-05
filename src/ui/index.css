@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+@theme {
+   /* ──────────────────────────────
+     🎨 Brand / Primary Colors
+     ────────────────────────────── */
+   --color-lightblue: #4A90E2;
+   /* Primary theme color → buttons, links, highlights */
+   --color-lightblue-dark: #357ABD;
+   /* Hover / active state for primary */
+
+   --color-green: #2ECC71;
+   /* Accent color → success, confirmation actions */
+   --color-green-dark: #27AE60;
+   /* Hover / active state for success actions */
+
+   /* ──────────────────────────────
+     🎨 Base / Background Colors
+     ────────────────────────────── */
+   --color-white: #FFFFFF;
+   /* Default background → clean, minimal look */
+   --color-gray-light: #F4F6F7;
+   /* Secondary background → panels, cards, sections */
+   --color-gray: #BDC3C7;
+   /* Borders, dividers, subtle UI elements */
+   --color-gray-dark: #34495E;
+   /* Secondary text → paragraphs, muted labels */
+
+   /* ──────────────────────────────
+     🎨 Typography / Navigation
+     ────────────────────────────── */
+   --color-navy: #2C3E50;
+   /* Headings, navigation bar, strong text */
+
+   /* ──────────────────────────────
+     🎨 Feedback / Status Colors
+     ────────────────────────────── */
+   --color-error: #E74C3C;
+   /* Error state → form validation, alerts */
+   --color-warning: #F39C12;
+   /* Warning state → caution messages */
+
+   /* ──────────────────────────────
+     🎬 Custom Animations
+     ────────────────────────────── */
+   --animate-fade-in: fade-in 0.2s ease-in-out;
+}
+
+/* Custom Animations */
+@keyframes fade-in {
+   from {
+      opacity: 0;
+   }
+
+   to {
+      opacity: 1;
+   }
+}
+
+/* Utility classes for animations */
+.animate-fade-in {
+   animation: fade-in 0.2s ease-in-out;
+}
